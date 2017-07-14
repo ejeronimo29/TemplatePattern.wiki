@@ -15,7 +15,7 @@ _AbstractClass (DataObject)_
 - Implementa un método template definiendo el esqueleto de un algoritmo
 - Define las operaciones primitivas abstractas que seran implementadas en las subclases concretas (hijas).
 
-_ConcreteClass(CustomerDataObject)_
+_ConcreteClass (CustomerDataObject)_
 - Implementa las operaciones primitivas
 
 **Ventajas:**
