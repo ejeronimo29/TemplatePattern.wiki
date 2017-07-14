@@ -5,7 +5,7 @@ En otras palabras, define una serie de pasos, los cuales pueden ser redefinidos 
 **Propósito:**
 Proporcionar un método que permite que las subclases redefinan partes del método sin rescribirlo.
 
-**Donde usar:**
+**Cuando usar:**
 - Cuando se necesita realizar un algoritmo que sea común para muchas clases.
 - Cuando se necesita de un esqueleto para un método, permitiendo que las subclases redefinan partes especificas del método.
 
