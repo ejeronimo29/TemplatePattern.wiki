@@ -20,6 +20,7 @@ _ConcreteClass (CustomerDataObject)_
 
 **Ventajas:**
 - Facilita la reutilización de código.
+
 **Desventajas:**
 - Hay mucha dependencia hacia la clase padre
 
