@@ -3,7 +3,7 @@ Es un patrón de diseño que define una estructura algoritmica en un método de 
 En otras palabras, define una serie de pasos, los cuales pueden ser redefinidos en las subclases.
 
 **Propósito:**
-Proporcionar un método que permite que las subclases redefinan partes del método sin rescribirlo.
+Proporcionar un método que permite a las subclases redefinir partes del método sin rescribirlo.
 
 **Cuando usar:**
 - Cuando se necesita realizar un algoritmo que sea común para muchas clases.
