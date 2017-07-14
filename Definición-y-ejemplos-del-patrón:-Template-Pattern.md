@@ -26,3 +26,5 @@ _ConcreteClass (CustomerDataObject)_
 **Malas prácticas:**
 - Cuando el método template se llena de métodos y maneja lógica
 - Cuando se crean métodos en la clase template que no serán implementados en las clases hijas
+
+![](http://stacktips.com/wp-content/uploads/2015/01/Template-Method-Design-Pattern-Example.png)
